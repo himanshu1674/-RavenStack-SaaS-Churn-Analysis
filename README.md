@@ -18,7 +18,7 @@ Using SQL and Power BI, the project explores customer churn trends, revenue leak
 
 - **Power BI** – Dashboard development, visualization and business analysis.
 - **SQL** – Data querying and analytical investigation.
-- **Excel / CSV** – Data handling and analysis.
+- **Power Query** – Data cleaning, transformation and preparation
 
 ## Business Questions
 
